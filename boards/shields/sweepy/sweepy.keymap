@@ -22,8 +22,8 @@
 #define WM 5
 #define RARE 6
 
-#define COMBO_PRIOR_IDLE 50
-#define COMBO_TIMEOUT_MS 35
+#define COMBO_PRIOR_IDLE 120
+#define COMBO_TIMEOUT_MS 40
 
 #define PRIOR_IDLE_MS 50
 #define QUICK_TAP_MS 500
@@ -161,7 +161,7 @@ MAKE_HRM(hmr, &kp, &kp, KEYS_L THUMBS)   // Right-hand HRMs
 
 		wm {
             bindings = <
-				___          &kp LG(Q)    &kp LG(W)     &kp LG(E)      &kp LG(R)       ___           ___           ___           ___          ___
+				&kp ESC      &kp LG(Q)    &kp LG(W)     &kp LG(E)      &kp LG(R)       ___           ___           ___           ___          ___
 				&kp LG(A)    &kp LG(N1)   &kp LG(N2)    &kp LG(N3)     &kp LG(F)       ___           &kp LSHFT     &kp LCTRL     &kp LALT     &kp LGUI
 				&kp LG(X)    &kp LG(N4)   &kp LG(N5)    &kp LG(N6)     ___             ___           ___           ___           ___          ___
 				                                        ___            ___             ___           ___
@@ -170,10 +170,10 @@ MAKE_HRM(hmr, &kp, &kp, KEYS_L THUMBS)   // Right-hand HRMs
 
 		rare {
 			bindings = <
-				XXX   XXX   &bt BT_SEL 3   &bt BT_SEL 0   &bootloader        &bootloader      &msc SCRL_DOWN   &mmv MOVE_UP     &msc SCRL_UP      XXX
-				XXX   XXX   &bt BT_SEL 4   &bt BT_SEL 1   &sys_reset         &sys_reset       &mmv MOVE_LEFT   &mmv MOVE_DOWN   &mmv MOVE_RIGHT   XXX
-				XXX   XXX   &bt BT_SEL 5   &bt BT_SEL 2   &bt BT_CLR_ALL     &studio_unlock   &mkp LCLK        &mkp MCLK        &mkp RCLK         XXX
-						                   XXX            XXX                &to QWERTY	      &to COLEMAK
+				XXX          XXX          &kp LG(SPACE) &bt BT_SEL 0   &bootloader     &bootloader      &msc SCRL_DOWN   &mmv MOVE_UP     &msc SCRL_UP      XXwX
+				XXX          XXX          XXX           &bt BT_SEL 1   &sys_reset      &sys_reset       &mmv MOVE_LEFT   &mmv MOVE_DOWN   &mmv MOVE_RIGHT   XXX
+				XXX          XXX          XXX           &bt BT_SEL 2   &bt BT_CLR_ALL  &studio_unlock   &mkp LCLK        &mkp MCLK        &mkp RCLK         XXX
+						                                XXX            XXX             &to QWERTY       &to COLEMAK
 			>;
 		};
 
