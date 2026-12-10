@@ -170,7 +170,7 @@ MAKE_HRM(hmr, &kp, &kp, KEYS_L THUMBS)   // Right-hand HRMs
 
 		rare {
 			bindings = <
-				XXX          XXX          &kp LG(SPACE) &bt BT_SEL 0   &bootloader     &bootloader      &msc SCRL_DOWN   &mmv MOVE_UP     &msc SCRL_UP      XXwX
+				XXX          XXX          &kp LG(SPACE) &bt BT_SEL 0   &bootloader     &bootloader      &msc SCRL_DOWN   &mmv MOVE_UP     &msc SCRL_UP      XXX
 				XXX          XXX          XXX           &bt BT_SEL 1   &sys_reset      &sys_reset       &mmv MOVE_LEFT   &mmv MOVE_DOWN   &mmv MOVE_RIGHT   XXX
 				XXX          XXX          XXX           &bt BT_SEL 2   &bt BT_CLR_ALL  &studio_unlock   &mkp LCLK        &mkp MCLK        &mkp RCLK         XXX
 						                                XXX            XXX             &to QWERTY       &to COLEMAK
